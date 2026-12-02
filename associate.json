@@ -1,7 +1,7 @@
 {
-  "archive_size": 153201792,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.124/ShowDigitalAssociate-0.1.124-macOS-arm64.zip",
-  "release_notes": "An added visit (like Additional photos) is dated by the day it was shot, so its photos go to the editor instead of being held.",
-  "sha256": "47e26b646d6060a05847db8cb35d765b35e0da4300ab85c7937c4868eb3d97a7",
-  "version": "0.1.124"
+  "archive_size": 153229435,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.125/ShowDigitalAssociate-0.1.125-macOS-arm64.zip",
+  "release_notes": "Sort: a camera on another time zone (e.g. Eastern in Georgia) is read correctly, and photos are grouped by where they were shot. A wrong clock can no longer file photos at the wrong house.",
+  "sha256": "d7947397a3f6bfc469293de6278d67243143c733d08776000615012c3d67c402",
+  "version": "0.1.125"
 }

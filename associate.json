@@ -1,7 +1,7 @@
 {
-  "archive_size": 153229435,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.125/ShowDigitalAssociate-0.1.125-macOS-arm64.zip",
-  "release_notes": "Sort: a camera on another time zone (e.g. Eastern in Georgia) is read correctly, and photos are grouped by where they were shot. A wrong clock can no longer file photos at the wrong house.",
-  "sha256": "d7947397a3f6bfc469293de6278d67243143c733d08776000615012c3d67c402",
-  "version": "0.1.125"
+  "archive_size": 153237976,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.126/ShowDigitalAssociate-0.1.126-macOS-arm64.zip",
+  "release_notes": "Reset never deletes unsent clips or review folders. Sort asks instead of filing a stop far from every booked house. A house shot early the same day can be sorted and uploaded on GPS proof.",
+  "sha256": "bb51da9889df4ca14261a68ea2d3baf3968a3678cbb8debb7a005d922d1d3d7d",
+  "version": "0.1.126"
 }

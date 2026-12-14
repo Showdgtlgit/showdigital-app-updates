@@ -1,7 +1,7 @@
 {
-  "archive_size": 39239986,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.185/ShowDigitalAdmin-0.1.185-macOS-arm64.zip",
-  "release_notes": "Upload screen no longer shows an earlier run's houses as extra dots.",
-  "sha256": "78bda13dd4438d9b2bd7adb56388b5972c131be88f42df6042044c9f616e13e3",
-  "version": "0.1.185"
+  "archive_size": 39240899,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.186/ShowDigitalAdmin-0.1.186-macOS-arm64.zip",
+  "release_notes": "Home's backup check trusts the mini's confirmation instead of the log. An upload that crashed is no longer shown as still running.",
+  "sha256": "64990c18070da1588270d98083b29dee96ffab755ca45bd46c573e1bc99eb278",
+  "version": "0.1.186"
 }

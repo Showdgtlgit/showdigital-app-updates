@@ -1,7 +1,7 @@
 {
-  "archive_size": 39240899,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.186/ShowDigitalAdmin-0.1.186-macOS-arm64.zip",
-  "release_notes": "Home's backup check trusts the mini's confirmation instead of the log. An upload that crashed is no longer shown as still running.",
-  "sha256": "64990c18070da1588270d98083b29dee96ffab755ca45bd46c573e1bc99eb278",
-  "version": "0.1.186"
+  "archive_size": 39250884,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.187/ShowDigitalAdmin-0.1.187-macOS-arm64.zip",
+  "release_notes": "Safety net for updates: if a new version installs but never opens, the app puts the previous version back by itself, skips the bad version, and tells you.",
+  "sha256": "1bcafcd0c0c3c3db6d5e731ea1bf143b2f239691ac58e199323b4dacf4c9852b",
+  "version": "0.1.187"
 }

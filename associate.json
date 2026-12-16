@@ -1,7 +1,7 @@
 {
-  "archive_size": 153292809,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.131/ShowDigitalAssociate-0.1.131-macOS-arm64.zip",
-  "release_notes": "Stop now works the moment you press it in Sort and Compress & Deliver, even while the app is still checking the schedule. Errors read as plain sentences.",
-  "sha256": "c2d9b2fa44ee45cd590bb6d5acb0901bd4e01cf736c8082895c3e1c799a56e4c",
-  "version": "0.1.131"
+  "archive_size": 153294521,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.133/ShowDigitalAssociate-0.1.133-macOS-arm64.zip",
+  "release_notes": "The \"Sort done\" text counts video folders (reels, walkthrough clips) as new work instead of houses \"from earlier left as sent\". Also ships 0.1.132: Central business time, same-day last delivery log line, palette colour tokens.",
+  "sha256": "e0114ddddd28d1a545cec019814d7250afa179048e4ffdeb68a172a2a802355c",
+  "version": "0.1.133"
 }

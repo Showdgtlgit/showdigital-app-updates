@@ -1,7 +1,7 @@
 {
-  "archive_size": 153282982,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.128/ShowDigitalAssociate-0.1.128-macOS-arm64.zip",
-  "release_notes": "The sort works out whose card it is (gear, then photo GPS on your phone) so another shooter's booking or phone can't claim your files. Order lookup retries stop when you stop an upload.",
-  "sha256": "191eef18fe2f7c9cbf3bc25976e20db412d78cc155b70c452cd98392ee987fa5",
-  "version": "0.1.128"
+  "archive_size": 153285110,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.129/ShowDigitalAssociate-0.1.129-macOS-arm64.zip",
+  "release_notes": "A launch that can't read today's work file now says so instead of closing. Uploads ride out a short Wi-Fi drop instead of failing the package. Delivery records reach the mini in the right order, and the sort ledger sync reports how it ended.",
+  "sha256": "692530d216bbf6f244507fa9132728520ca0ad88663cec7f903f55a6b6dbf686",
+  "version": "0.1.129"
 }

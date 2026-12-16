@@ -1,7 +1,7 @@
 {
-  "archive_size": 39292077,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.193/ShowDigitalAdmin-0.1.193-macOS-arm64.zip",
-  "release_notes": "Compress & Deliver Later: zips build now and upload by themselves once the Mac is off Starlink (Deliver now sends right away).",
-  "sha256": "fdd32c764b18f1750565ca583e9b052e5bc02246bb361e8bfb0eb30d36713d24",
-  "version": "0.1.193"
+  "archive_size": 39293581,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.194/ShowDigitalAdmin-0.1.194-macOS-arm64.zip",
+  "release_notes": "Practice replays no longer freeze the window, and Restore explains a failed job in one plain sentence.",
+  "sha256": "785257cf433880d16eeb207fc97e6b36568ff933c810beb4f935a2649f11931d",
+  "version": "0.1.194"
 }

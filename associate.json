@@ -1,7 +1,7 @@
 {
-  "archive_size": 153289730,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.130/ShowDigitalAssociate-0.1.130-macOS-arm64.zip",
-  "release_notes": "Updates must come signed by Show Digital before they install, a downloaded update is kept if it has to wait, and repeated failed update checks now show under the version.",
-  "sha256": "be96a5d032ecdc37ca20f84dc6fb7274bf3e97749cbb0fd4680ec519b6558643",
-  "version": "0.1.130"
+  "archive_size": 153292809,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.131/ShowDigitalAssociate-0.1.131-macOS-arm64.zip",
+  "release_notes": "Stop now works the moment you press it in Sort and Compress & Deliver, even while the app is still checking the schedule. Errors read as plain sentences.",
+  "sha256": "c2d9b2fa44ee45cd590bb6d5acb0901bd4e01cf736c8082895c3e1c799a56e4c",
+  "version": "0.1.131"
 }

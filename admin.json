@@ -1,7 +1,7 @@
 {
-  "archive_size": 39275563,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.190/ShowDigitalAdmin-0.1.190-macOS-arm64.zip",
-  "release_notes": "Downloads missing reel footage and source clips from Home on its own, recovers stalled downloads, keeps busy folders from blocking the app, and adds selective restores, backup health and a monthly order review.",
-  "sha256": "5d74b2565898a634e8e626295f30337c7a9a5f2889755e6dbb478baafcefae81",
-  "version": "0.1.190"
+  "archive_size": 39279462,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.191/ShowDigitalAdmin-0.1.191-macOS-arm64.zip",
+  "release_notes": "Updates never install behind a dialog and always finish the restart. Days that finish themselves now show in History. Pressing Start during the morning update check no longer runs setup twice. Home no longer calls a split day complete while a shoot still needs sorting.",
+  "sha256": "10f5fb31cfd6215c893f25b37e33dba5256c2bd50a53e53311dcd12934e2bfbe",
+  "version": "0.1.191"
 }

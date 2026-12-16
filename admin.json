@@ -1,7 +1,7 @@
 {
-  "archive_size": 39293581,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.194/ShowDigitalAdmin-0.1.194-macOS-arm64.zip",
-  "release_notes": "Practice replays no longer freeze the window, and Restore explains a failed job in one plain sentence.",
-  "sha256": "785257cf433880d16eeb207fc97e6b36568ff933c810beb4f935a2649f11931d",
-  "version": "0.1.194"
+  "archive_size": 39295749,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.195/ShowDigitalAdmin-0.1.195-macOS-arm64.zip",
+  "release_notes": "Midnight no longer pulls you off the page you are on, and every colour in the app now comes from the design palette.",
+  "sha256": "44642f62392300c58646b095c663c7f36bde336671b76d810d27832210506629",
+  "version": "0.1.195"
 }

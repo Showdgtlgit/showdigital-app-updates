@@ -1,7 +1,7 @@
 {
-  "archive_size": 39279462,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.191/ShowDigitalAdmin-0.1.191-macOS-arm64.zip",
-  "release_notes": "Updates never install behind a dialog and always finish the restart. Days that finish themselves now show in History. Pressing Start during the morning update check no longer runs setup twice. Home no longer calls a split day complete while a shoot still needs sorting.",
-  "sha256": "10f5fb31cfd6215c893f25b37e33dba5256c2bd50a53e53311dcd12934e2bfbe",
-  "version": "0.1.191"
+  "archive_size": 39284122,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.192/ShowDigitalAdmin-0.1.192-macOS-arm64.zip",
+  "release_notes": "Updates must come signed by Show Digital before they install, a downloaded update is kept if it has to wait, and repeated failed update checks now show on Home.",
+  "sha256": "7510d6b7c4c50561acc8d3cf9639c8c64a72eeb70383457a0312f64b33c8a954",
+  "version": "0.1.192"
 }

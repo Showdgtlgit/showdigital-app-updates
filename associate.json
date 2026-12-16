@@ -1,7 +1,7 @@
 {
-  "archive_size": 153237976,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.126/ShowDigitalAssociate-0.1.126-macOS-arm64.zip",
-  "release_notes": "Reset never deletes unsent clips or review folders. Sort asks instead of filing a stop far from every booked house. A house shot early the same day can be sorted and uploaded on GPS proof.",
-  "sha256": "bb51da9889df4ca14261a68ea2d3baf3968a3678cbb8debb7a005d922d1d3d7d",
-  "version": "0.1.126"
+  "archive_size": 153255550,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.127/ShowDigitalAssociate-0.1.127-macOS-arm64.zip",
+  "release_notes": "Saved progress is protected if a day file can't be read, the sort ledger syncs in the background, Stop on uploads responds right away, and a bad update now rolls itself back.",
+  "sha256": "153ff1663563d1bcc3848dc41c59d13360155c662a08f8c141fd2aede47e1bc4",
+  "version": "0.1.127"
 }

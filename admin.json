@@ -1,7 +1,7 @@
 {
-  "archive_size": 39284122,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.192/ShowDigitalAdmin-0.1.192-macOS-arm64.zip",
-  "release_notes": "Updates must come signed by Show Digital before they install, a downloaded update is kept if it has to wait, and repeated failed update checks now show on Home.",
-  "sha256": "7510d6b7c4c50561acc8d3cf9639c8c64a72eeb70383457a0312f64b33c8a954",
-  "version": "0.1.192"
+  "archive_size": 39292077,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.193/ShowDigitalAdmin-0.1.193-macOS-arm64.zip",
+  "release_notes": "Compress & Deliver Later: zips build now and upload by themselves once the Mac is off Starlink (Deliver now sends right away).",
+  "sha256": "fdd32c764b18f1750565ca583e9b052e5bc02246bb361e8bfb0eb30d36713d24",
+  "version": "0.1.193"
 }

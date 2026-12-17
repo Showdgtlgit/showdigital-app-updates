@@ -1,7 +1,7 @@
 {
-  "archive_size": 153294521,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.133/ShowDigitalAssociate-0.1.133-macOS-arm64.zip",
-  "release_notes": "The \"Sort done\" text counts video folders (reels, walkthrough clips) as new work instead of houses \"from earlier left as sent\". Also ships 0.1.132: Central business time, same-day last delivery log line, palette colour tokens.",
-  "sha256": "e0114ddddd28d1a545cec019814d7250afa179048e4ffdeb68a172a2a802355c",
-  "version": "0.1.133"
+  "archive_size": 153435144,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.134/ShowDigitalAssociate-0.1.134-macOS-arm64.zip",
+  "release_notes": "The sorter now files each shoot by the camera's GPS, the phone's GPS and capture times against the day's bookings in order. It no longer uses map pins. Anything it cannot place still comes to review.",
+  "sha256": "f2c329b3ea81bfe8351ae2994845cd004f92d0da6614836ecf182f33f7b33930",
+  "version": "0.1.134"
 }

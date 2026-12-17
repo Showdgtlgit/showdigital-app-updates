@@ -1,7 +1,7 @@
 {
-  "archive_size": 39319479,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.197/ShowDigitalAdmin-0.1.197-macOS-arm64.zip",
-  "release_notes": "Mac notifications now arrive: Home says when macOS has them switched off, with where to turn them on. A month verified long ago is no longer announced.",
-  "sha256": "5a51a52cfb549e269edf44083b189e0a66ac34e04aa4e01f7f1b62c721529342",
-  "version": "0.1.197"
+  "archive_size": 39320547,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.198/ShowDigitalAdmin-0.1.198-macOS-arm64.zip",
+  "release_notes": "Delivery: each order card has a Map chip that opens the order's Field Map (pin and parcel lines), like the dashboard's Map.",
+  "sha256": "3bb5b1db7f20541b7ffe1cfc19c86aa22cc1c2f057fd8ee30477bf256f4a1ace",
+  "version": "0.1.198"
 }

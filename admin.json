@@ -1,7 +1,7 @@
 {
-  "archive_size": 39320547,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.198/ShowDigitalAdmin-0.1.198-macOS-arm64.zip",
-  "release_notes": "Delivery: each order card has a Map chip that opens the order's Field Map (pin and parcel lines), like the dashboard's Map.",
-  "sha256": "3bb5b1db7f20541b7ffe1cfc19c86aa22cc1c2f057fd8ee30477bf256f4a1ace",
-  "version": "0.1.198"
+  "archive_size": 39322514,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.199/ShowDigitalAdmin-0.1.199-macOS-arm64.zip",
+  "release_notes": "Restore window: a Stop for Check all archives and Test restore. The last finished check stays on record; backups and restores still run to the end.",
+  "sha256": "1156a83cdd5966dfa4a6cb72dd16bd654da77a9433351c5b2dd594faf6b15c23",
+  "version": "0.1.199"
 }

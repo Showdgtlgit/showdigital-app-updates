@@ -1,7 +1,7 @@
 {
-  "archive_size": 39317300,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.196/ShowDigitalAdmin-0.1.196-macOS-arm64.zip",
-  "release_notes": "Stays open after delivery and sends Mac notifications (files arrived, uploads owed, orders late/due/ready, team pay, month close; 7 AM-9 PM Central). Home no longer asks you to start a day with no shoots of yours.",
-  "sha256": "3802de8dd49d1895da37cd8dd14994a429482bf4367416b8d1ff4c9655fcfdb8",
-  "version": "0.1.196"
+  "archive_size": 39319479,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.197/ShowDigitalAdmin-0.1.197-macOS-arm64.zip",
+  "release_notes": "Mac notifications now arrive: Home says when macOS has them switched off, with where to turn them on. A month verified long ago is no longer announced.",
+  "sha256": "5a51a52cfb549e269edf44083b189e0a66ac34e04aa4e01f7f1b62c721529342",
+  "version": "0.1.197"
 }

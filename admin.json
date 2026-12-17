@@ -1,7 +1,7 @@
 {
-  "archive_size": 39295749,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.195/ShowDigitalAdmin-0.1.195-macOS-arm64.zip",
-  "release_notes": "Midnight no longer pulls you off the page you are on, and every colour in the app now comes from the design palette.",
-  "sha256": "44642f62392300c58646b095c663c7f36bde336671b76d810d27832210506629",
-  "version": "0.1.195"
+  "archive_size": 39317300,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.196/ShowDigitalAdmin-0.1.196-macOS-arm64.zip",
+  "release_notes": "Stays open after delivery and sends Mac notifications (files arrived, uploads owed, orders late/due/ready, team pay, month close; 7 AM-9 PM Central). Home no longer asks you to start a day with no shoots of yours.",
+  "sha256": "3802de8dd49d1895da37cd8dd14994a429482bf4367416b8d1ff4c9655fcfdb8",
+  "version": "0.1.196"
 }

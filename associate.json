@@ -1,7 +1,7 @@
 {
-  "archive_size": 153435144,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.134/ShowDigitalAssociate-0.1.134-macOS-arm64.zip",
-  "release_notes": "The sorter now files each shoot by the camera's GPS, the phone's GPS and capture times against the day's bookings in order. It no longer uses map pins. Anything it cannot place still comes to review.",
-  "sha256": "f2c329b3ea81bfe8351ae2994845cd004f92d0da6614836ecf182f33f7b33930",
-  "version": "0.1.134"
+  "archive_size": 174726035,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.135/ShowDigitalAssociate-0.1.135-macOS-arm64.zip",
+  "release_notes": "Walkthrough marker screen: mark in & out points while the shoot uploads.",
+  "sha256": "055eecae426804f9cf43abdb074a7b256ca98695caa7ca7b89779c8908879f37",
+  "version": "0.1.135"
 }

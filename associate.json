@@ -1,7 +1,7 @@
 {
-  "archive_size": 174726035,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.135/ShowDigitalAssociate-0.1.135-macOS-arm64.zip",
-  "release_notes": "Walkthrough marker screen: mark in & out points while the shoot uploads.",
-  "sha256": "055eecae426804f9cf43abdb074a7b256ca98695caa7ca7b89779c8908879f37",
-  "version": "0.1.135"
+  "archive_size": 174728159,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.136/ShowDigitalAssociate-0.1.136-macOS-arm64.zip",
+  "release_notes": "Walkthrough marker screen: press S to mark a shaky spot to smooth.",
+  "sha256": "8a568cbb4bf1d445ea100cb29d8cabd08f5fbac2cc6dfec6b3f6cf272c122aac",
+  "version": "0.1.136"
 }

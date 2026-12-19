@@ -1,7 +1,7 @@
 {
-  "archive_size": 48775722,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.201/ShowDigitalAdmin-0.1.201-macOS-arm64.zip",
-  "release_notes": "Walkthrough marker screen: press S to mark a shaky spot to smooth.",
-  "sha256": "fad4e526073f4ffc34e0e5642f4150f8125db75290ad52b42354b70fb249f6c1",
-  "version": "0.1.201"
+  "archive_size": 48794175,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.203/ShowDigitalAdmin-0.1.203-macOS-arm64.zip",
+  "release_notes": "Walkthrough marking: sharp, smooth playback and scrubbing; bigger marks; click or drag to pick marks and delete them; Reels > Mark a Walkthrough for any recent listing; optional click scan to find rooms.",
+  "sha256": "62c32aeec792aeb7a9ba4aceed2399e478fc25bdec5694bf0cfc4496abfd9503",
+  "version": "0.1.203"
 }

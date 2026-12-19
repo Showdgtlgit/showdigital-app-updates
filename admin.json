@@ -1,7 +1,7 @@
 {
-  "archive_size": 48771546,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.200/ShowDigitalAdmin-0.1.200-macOS-arm64.zip",
-  "release_notes": "Walkthrough marker screen: mark in & out points while the shoot uploads (smooth 23.976 playback, Q/W trims, Resolve keys).",
-  "sha256": "67afb3a400223637e0c6c675e82288bf3da3c91934f59fde1d7ddd5aafc9b677",
-  "version": "0.1.200"
+  "archive_size": 48775722,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.201/ShowDigitalAdmin-0.1.201-macOS-arm64.zip",
+  "release_notes": "Walkthrough marker screen: press S to mark a shaky spot to smooth.",
+  "sha256": "fad4e526073f4ffc34e0e5642f4150f8125db75290ad52b42354b70fb249f6c1",
+  "version": "0.1.201"
 }

@@ -1,7 +1,7 @@
 {
-  "archive_size": 174796061,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.142/ShowDigitalAssociate-0.1.142-macOS-arm64.zip",
-  "release_notes": "Drone photos now sort to the right house even when the drone's clock runs a few minutes off.",
-  "sha256": "062e62e51c60f38e4edd1bd06055fc65770e2b1ce00d88b121d065e237116d9d",
-  "version": "0.1.142"
+  "archive_size": 174796553,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.143/ShowDigitalAssociate-0.1.143-macOS-arm64.zip",
+  "release_notes": "Simpler walkthrough marking: one press places a mark, the next closes the section. Numbers sit under the timeline, and Done waits until every section is closed.",
+  "sha256": "9b27e36e89f7e7e7e7ef4b46b4f86307e1f6ad23e509bdf0c810db832d6b46c7",
+  "version": "0.1.143"
 }

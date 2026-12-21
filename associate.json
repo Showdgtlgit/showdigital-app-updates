@@ -1,7 +1,7 @@
 {
-  "archive_size": 174792691,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.140/ShowDigitalAssociate-0.1.140-macOS-arm64.zip",
-  "release_notes": "Mark the walkthrough first: the marking page opens before Compress & Deliver and sends on Done marking; automatic start and end, numbered sections, N to undo, Stabilize.",
-  "sha256": "d70634bf8365379ca3261ce8e82e50be9e0be8b4505551645a5c6a885b7f6f16",
-  "version": "0.1.140"
+  "archive_size": 174793747,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.141/ShowDigitalAssociate-0.1.141-macOS-arm64.zip",
+  "release_notes": "The marking page opens by itself when the photo review finishes; Done marking starts Compress & Deliver.",
+  "sha256": "c53ec44545eeec5eb15135aa13b1cf935f0dd147e2240c38c2391fe403536822",
+  "version": "0.1.141"
 }

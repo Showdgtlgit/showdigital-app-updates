@@ -1,7 +1,7 @@
 {
-  "archive_size": 174741411,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.138/ShowDigitalAssociate-0.1.138-macOS-arm64.zip",
-  "release_notes": "Walkthrough marking: sharp, smooth playback and scrubbing; bigger marks; click or drag to pick marks and delete them; optional click scan to find rooms.",
-  "sha256": "2bbc8e95ddc7f1a5ba9f8f22a251f29addb052e6a3f4a76a96cccdfc0be89bf0",
-  "version": "0.1.138"
+  "archive_size": 174779739,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.139/ShowDigitalAssociate-0.1.139-macOS-arm64.zip",
+  "release_notes": "Mark walkthrough reels in the main window. The first and last frames are included automatically. Switch between listings and resume saved drafts before finishing the day. Practice marks stay on this Mac.",
+  "sha256": "c8b215f23e8168baa6fce6bd779afa577b04c80ab48cb006d228c5794343d941",
+  "version": "0.1.139"
 }

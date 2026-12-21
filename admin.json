@@ -1,7 +1,7 @@
 {
-  "archive_size": 48794175,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.203/ShowDigitalAdmin-0.1.203-macOS-arm64.zip",
-  "release_notes": "Walkthrough marking: sharp, smooth playback and scrubbing; bigger marks; click or drag to pick marks and delete them; Reels > Mark a Walkthrough for any recent listing; optional click scan to find rooms.",
-  "sha256": "62c32aeec792aeb7a9ba4aceed2399e478fc25bdec5694bf0cfc4496abfd9503",
-  "version": "0.1.203"
+  "archive_size": 48826981,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.204/ShowDigitalAdmin-0.1.204-macOS-arm64.zip",
+  "release_notes": "Mark walkthrough reels in the main window. The first and last frames are included automatically. Switch between listings and resume saved drafts before finishing the day. You can also mark a delivered walkthrough from Reels.",
+  "sha256": "2ea7462d7231878c780e93514772f09edeb6bf58f9b17a8322ab79c7682c6285",
+  "version": "0.1.204"
 }

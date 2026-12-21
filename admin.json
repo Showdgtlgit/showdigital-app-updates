@@ -1,7 +1,7 @@
 {
-  "archive_size": 48826981,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.204/ShowDigitalAdmin-0.1.204-macOS-arm64.zip",
-  "release_notes": "Mark walkthrough reels in the main window. The first and last frames are included automatically. Switch between listings and resume saved drafts before finishing the day. You can also mark a delivered walkthrough from Reels.",
-  "sha256": "2ea7462d7231878c780e93514772f09edeb6bf58f9b17a8322ab79c7682c6285",
-  "version": "0.1.204"
+  "archive_size": 48838820,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.205/ShowDigitalAdmin-0.1.205-macOS-arm64.zip",
+  "release_notes": "Walkthrough marking v3: marking page inside the app, Done marking sends right away; Reels > Mark a Walkthrough sends on Done.",
+  "sha256": "832ba811127fe03418be5a8eaae594f16edac089b07e46bd3f2cb91554a72a04",
+  "version": "0.1.205"
 }

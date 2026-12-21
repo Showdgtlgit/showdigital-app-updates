@@ -1,7 +1,7 @@
 {
-  "archive_size": 174779739,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.139/ShowDigitalAssociate-0.1.139-macOS-arm64.zip",
-  "release_notes": "Mark walkthrough reels in the main window. The first and last frames are included automatically. Switch between listings and resume saved drafts before finishing the day. Practice marks stay on this Mac.",
-  "sha256": "c8b215f23e8168baa6fce6bd779afa577b04c80ab48cb006d228c5794343d941",
-  "version": "0.1.139"
+  "archive_size": 174792691,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.140/ShowDigitalAssociate-0.1.140-macOS-arm64.zip",
+  "release_notes": "Mark the walkthrough first: the marking page opens before Compress & Deliver and sends on Done marking; automatic start and end, numbered sections, N to undo, Stabilize.",
+  "sha256": "d70634bf8365379ca3261ce8e82e50be9e0be8b4505551645a5c6a885b7f6f16",
+  "version": "0.1.140"
 }

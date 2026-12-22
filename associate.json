@@ -1,7 +1,7 @@
 {
-  "archive_size": 174796553,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.143/ShowDigitalAssociate-0.1.143-macOS-arm64.zip",
-  "release_notes": "Simpler walkthrough marking: one press places a mark, the next closes the section. Numbers sit under the timeline, and Done waits until every section is closed.",
-  "sha256": "9b27e36e89f7e7e7e7ef4b46b4f86307e1f6ad23e509bdf0c810db832d6b46c7",
-  "version": "0.1.143"
+  "archive_size": 174797729,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.144/ShowDigitalAssociate-0.1.144-macOS-arm64.zip",
+  "release_notes": "The marking screen's estimated length now matches the faster reels.",
+  "sha256": "ffbeafa1fc39653d0cbb7a3f9f29dd72fa0f2934238935b6de41fd5216e1b733",
+  "version": "0.1.144"
 }

@@ -1,7 +1,7 @@
 {
-  "archive_size": 48839501,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.206/ShowDigitalAdmin-0.1.206-macOS-arm64.zip",
-  "release_notes": "Simpler walkthrough marking: one press places a mark, the next closes the section. Numbers sit under the timeline, and Done waits until every section is closed.",
-  "sha256": "27d94f8152ad64e17d29b4c387b67a54eca9f2b61db7fe0784b41fe5282cb8d8",
-  "version": "0.1.206"
+  "archive_size": 48839019,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.207/ShowDigitalAdmin-0.1.207-macOS-arm64.zip",
+  "release_notes": "The marking screen's estimated length now matches the faster reels.",
+  "sha256": "ce8bcb09d57af01d7efcf92410105967da4659c38e0155e91ca45c81832d8766",
+  "version": "0.1.207"
 }

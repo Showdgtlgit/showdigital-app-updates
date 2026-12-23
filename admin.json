@@ -1,7 +1,7 @@
 {
-  "archive_size": 48843123,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.208/ShowDigitalAdmin-0.1.208-macOS-arm64.zip",
-  "release_notes": "The estimated reel length on the marking screen matches the finished reels again. Sections marked very close together show as one row, because they play as one shot.",
-  "sha256": "60072f7325919f28ea28ae5df6baf088713e061957a669c23e20715711abc439",
-  "version": "0.1.208"
+  "archive_size": 48847091,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.209/ShowDigitalAdmin-0.1.209-macOS-arm64.zip",
+  "release_notes": "Morning setup: if the internet drops for a moment, Admin waits and tries again. If setup is already running, Admin says so and waits for it instead of showing a failure.",
+  "sha256": "cbc9faa7049d9f6458b20eb06ea62ff023bdbfae30f5dcb990595dcff6ca344b",
+  "version": "0.1.209"
 }

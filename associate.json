@@ -1,7 +1,7 @@
 {
-  "archive_size": 174797729,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.144/ShowDigitalAssociate-0.1.144-macOS-arm64.zip",
-  "release_notes": "The marking screen's estimated length now matches the faster reels.",
-  "sha256": "ffbeafa1fc39653d0cbb7a3f9f29dd72fa0f2934238935b6de41fd5216e1b733",
-  "version": "0.1.144"
+  "archive_size": 174800801,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/associate-v0.1.145/ShowDigitalAssociate-0.1.145-macOS-arm64.zip",
+  "release_notes": "The estimated reel length on the marking screen matches the finished reels again. Sections marked very close together show as one row, because they play as one shot.",
+  "sha256": "75ea571f3756d45019c895aedd0cdb485fbdb3d2bec633528866a300c71b8235",
+  "version": "0.1.145"
 }

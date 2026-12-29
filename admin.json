@@ -1,7 +1,7 @@
 {
-  "archive_size": 48850174,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.210/ShowDigitalAdmin-0.1.210-macOS-arm64.zip",
-  "release_notes": "Busy days fit a smaller window: Stop and Finish day stay on screen with seven orders, even with a walkthrough reel to mark.",
-  "sha256": "ddbea34f0a369fbef8bea5c400a7cdaeef9b45ab991ef8fb564443b7a253ee42",
-  "version": "0.1.210"
+  "archive_size": 48856439,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.211/ShowDigitalAdmin-0.1.211-macOS-arm64.zip",
+  "release_notes": "Detect Audio Clicks ignores faint sounds and asks how you clicked. Sorted days are cross-checked by GPS again.",
+  "sha256": "5e0b246cc8626fa59e71189d05d53899c1070b6edcfd92783399a3e50737f06c",
+  "version": "0.1.211"
 }

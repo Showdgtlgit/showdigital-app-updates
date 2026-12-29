@@ -1,7 +1,7 @@
 {
-  "archive_size": 48847091,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.209/ShowDigitalAdmin-0.1.209-macOS-arm64.zip",
-  "release_notes": "Morning setup: if the internet drops for a moment, Admin waits and tries again. If setup is already running, Admin says so and waits for it instead of showing a failure.",
-  "sha256": "cbc9faa7049d9f6458b20eb06ea62ff023bdbfae30f5dcb990595dcff6ca344b",
-  "version": "0.1.209"
+  "archive_size": 48850174,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.210/ShowDigitalAdmin-0.1.210-macOS-arm64.zip",
+  "release_notes": "Busy days fit a smaller window: Stop and Finish day stay on screen with seven orders, even with a walkthrough reel to mark.",
+  "sha256": "ddbea34f0a369fbef8bea5c400a7cdaeef9b45ab991ef8fb564443b7a253ee42",
+  "version": "0.1.210"
 }

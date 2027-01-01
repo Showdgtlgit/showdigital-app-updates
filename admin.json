@@ -1,7 +1,7 @@
 {
-  "archive_size": 48856439,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.211/ShowDigitalAdmin-0.1.211-macOS-arm64.zip",
-  "release_notes": "Detect Audio Clicks ignores faint sounds and asks how you clicked. Sorted days are cross-checked by GPS again.",
-  "sha256": "5e0b246cc8626fa59e71189d05d53899c1070b6edcfd92783399a3e50737f06c",
-  "version": "0.1.211"
+  "archive_size": 48863594,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/admin-v0.1.212/ShowDigitalAdmin-0.1.212-macOS-arm64.zip",
+  "release_notes": "Behind-the-scenes cleanup: Admin and Associate now run one shared copy of their common code. Nothing looks or works differently.",
+  "sha256": "fec51c36bdb6c4156573820721e0683bd01fc7e3916b4a9dec4f779e5397fb2e",
+  "version": "0.1.212"
 }

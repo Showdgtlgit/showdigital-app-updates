@@ -1,7 +1,7 @@
 {
-  "archive_size": 318630,
-  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/chat-v1.0.5/ShowDigitalChat-1.0.5-macOS.zip",
+  "archive_size": 325764,
+  "download_url": "https://github.com/Showdgtlgit/showdigital-app-updates/releases/download/chat-v1.0.6/ShowDigitalChat-1.0.6-macOS.zip",
   "release_notes": "Team chat for the Mac.",
-  "sha256": "5c00b16d2287367bc951b9a9dc651d06d85e759fbf6e4859df9db131a0cf8814",
-  "version": "1.0.5"
+  "sha256": "51bf9c16a45d43c383da10a6f73fbb3051c0017e8fd6c21e9f41e8a0c0149ea7",
+  "version": "1.0.6"
 }
